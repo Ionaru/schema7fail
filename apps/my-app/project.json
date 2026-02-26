@@ -63,7 +63,9 @@
     },
     "test": {
       "executor": "@angular/build:unit-test",
-      "options": {}
+      "options": {
+        "reporters": [["junit", {"suiteName": "MyApp"}]]
+      }
     },
     "serve-static": {
       "continuous": true,
